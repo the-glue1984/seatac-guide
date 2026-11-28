@@ -1,0 +1,215 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+	margin:0;
+	font-family: 'Poppins', sans-serif;
+}
+
+#hero {
+   
+    text-align: center;
+    background-image: url("images/air-rainier.jpg");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    height: 600px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+	
+	margin-top: 55px;
+	padding: 15px 15px;
+	background: white;
+	border-radius:10px;
+}
+
+h2 {
+	margin-top: 0px;
+	
+	padding: 15px 15px;
+	background: white;
+	border-radius:10px;
+}
+
+h3 {
+	
+    text-align: center;
+    color: white;
+    background: #1D3557;
+    padding: 15px 25px;
+    border-radius: 10px;
+    width: fit-content;
+    margin: 30px auto;
+margin-bottom:40px;
+}
+
+
+.wildcat-img {
+	width:275px;
+	height:270px;
+	background-image: url("images/wildcat.jpg");
+	background-repeat: no-repeat;
+	background-size:cover;
+	 margin-bottom: 30px;
+	 border-radius: 50%;
+	
+}
+
+.wildcat-img:hover {
+    background-image: url("images/Gaynor.jpg");
+   
+}
+
+
+
+.cityseatac-gif {
+	width:290px;
+	height:270px;
+	background-image: url("images/seatac.png");
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position:center;
+        margin-bottom: 30px;
+}
+
+
+.cityseatac-gif:hover {
+	 background-image: url("images/anglelake.jpg");
+}
+
+.cityseatac-gif2 {
+	width:290px;
+	height:270px;
+	background-image: url("images/seatac.png");
+	background-repeat: no-repeat;
+	 margin-bottom: 30px;
+	background-size: cover;
+	background-position: center;
+}
+
+.cityseatac-gif2:hover {
+	 background-image: url("images/landscape.jpg");
+}
+
+
+
+
+.activity-card1{
+		
+    width: 270px;
+    height: 270px;
+    object-fit: cover;
+text-align:center;
+}
+
+.activity-card2{
+		
+    width: 270px;
+    height: 270px;
+    object-fit: cover;
+text-align:center;
+}
+
+
+.activity-card3 {
+		
+    width: 270px;
+    height: 270px;
+    object-fit: cover;
+text-align:center;
+}
+
+.activity-card h4 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #1D3557;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.activity-card p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #444;
+}
+	
+
+#main {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+#main h4 {
+    color: #1D3557;
+}
+
+#main p {
+    color: #333;
+
+    }
+
+
+
+#activities {
+    display: flex;
+    justify-content:space-evenly;
+   
+}
+
+#guide {
+    margin-top:150px;
+}
+
+
+.avatar {
+	width:200px;
+	border-radius:50px;
+	margin-right: 25px;
+}
+
+.card {
+	margin-left:auto;
+	margin-right:auto;
+	padding:20px;
+	display:flex;
+	justify-content:space-around;
+	text-align:center;
+	background:#ddebf8;
+	color:#2b2839;
+	margin-top:200px;
+	margin-bottom:200px;
+	border-radius:50px;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: white;
+    text-align: center;
+    font-size: 24px;
+}
+	
+
+
+
+
+
+
+
+
+
+
+
+
